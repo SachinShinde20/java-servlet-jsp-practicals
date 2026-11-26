@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="https://jakarta.ee/xml/ns/jakartaee"
+	xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+	id="WebApp_ID" version="5.0">
+
+	<display-name>05_ServletConfig_and_ServletContext</display-name>
+
+	<welcome-file-list>
+		<welcome-file>testservlet</welcome-file>
+	</welcome-file-list>
+	
+	<!-- Servlet context parameters -->
+    <context-param>
+        <param-name>appName</param-name>
+        <param-value>Student Management System</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>supportEmail</param-name>
+        <param-value>support@example.com</param-value>
+    </context-param>
+    
+    <context-param>
+    		<param-name>location</param-name>
+    		<param-value>Pune, India</param-value>
+    </context-param>
+
+</web-app>

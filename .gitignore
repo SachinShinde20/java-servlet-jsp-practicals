@@ -1,0 +1,20 @@
+# Compiled classes and Eclipse build output
+build/
+bin/
+target/
+*.class
+
+# Machine-specific Eclipse settings
+.settings/
+.metadata/
+
+# Auto-generated manifests (remove this line only if you hand-edited a MANIFEST.MF)
+MANIFEST.MF
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*~

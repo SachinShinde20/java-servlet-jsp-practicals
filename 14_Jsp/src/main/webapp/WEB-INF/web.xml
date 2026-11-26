@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="https://jakarta.ee/xml/ns/jakartaee"
+	xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+	id="WebApp_ID" version="5.0">
+
+	<display-name>14_Jsp</display-name>
+
+	<welcome-file-list>
+		<welcome-file>index.jsp</welcome-file>
+	</welcome-file-list>
+
+	<!-- Handling Invalid URLs and Restrict Access to Application Pages -->
+	<!-- 404 — The requested resource or route doesn't exist. 
+		 401 — Authentication is required or has failed. 
+		 403 — The user is recognized or authenticated but is not allowed to access the resource. -->
+	<error-page>
+		<error-code>404</error-code>
+		<location>/invalid_url_error_page.jsp</location>
+	</error-page>
+
+	<error-page>
+		<error-code>401</error-code>
+		<location>/invalid_url_error_page.jsp</location>
+	</error-page>
+
+</web-app>
